@@ -1,4 +1,4 @@
-# **CONCLUSION **
+# **CONCLUSION**
 
 Como se detalla en la documentación, el desarrollo de TimShop, nuestra tienda online descentralizada, ha pasado por un proceso integral que respalda y garantiza la alineación con los requisitos específicos del cliente. A lo largo de esta travesía, hemos trabajado diligentemente para asegurar que cada aspecto del proyecto esté diseñado para cubrir al 100% las necesidades de todos los involucrados, cumpliendo con las normas y estándares establecidos para este tipo de plataformas digitales.
 
