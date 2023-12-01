@@ -1,6 +1,6 @@
 # **PARTICIPANTES DEL PROYECTO**
 
-# Participantes del proyecto
+
  | **Rol** | **Nombre** | 
   |------------|-----|
   |@| Isai Reyes Peña
