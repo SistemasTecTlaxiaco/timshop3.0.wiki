@@ -163,24 +163,27 @@ Rendimiento | Paso | Cola de   tiempo
 Frecuencia   esperada | 10 veces / hora
 Comentarios | Ninguno
 
+<br>
+<br>
+<br>
 
 
 
 
 
-RF-05 ALTA DE   PRODUCTOS (REGISTRAR PRODUCTOS)
+### RF-05 ALTA DE   PRODUCTOS (REGISTRAR PRODUCTOS)
 
 
-
+<br>
 
 ![image](https://github.com/isaireyesp1/ejercicio1/assets/80172078/8eaf469d-6bd6-474a-a980-c98e6e178c7b)
 
-
+<br>
 
 RF-05 | ALTA DE   PRODUCTOS (REGISTRAR PRODUCTOS)
 -- | --
-Objetivos   asociados | ●         Gestión de Inventario   ●         Publicación de Catálogo   ●         Información Detallada de Productos   ●         Categorización y Organización   ●         Control de Precios y Disponibilidad   ●         Gestión de Variaciones de Productos
-Requisitos   asociados | ●         Autenticación y Autorización   ●         Validación de Datos de Producto   ●         Gestión de Imágenes y Multimedia   ●         Categorización y Organización   ●         Control de Precios y   Disponibilidad   ●         Gestión de Variaciones de Producto
+Objetivos   asociados | ●         Gestión de Inventario   <br>●         Publicación de Catálogo   <br>●         Información Detallada de Productos   <br>●         Categorización y Organización   <br>●         Control de Precios y Disponibilidad   <br>●         Gestión de Variaciones de Productos
+Requisitos   asociados | ●         Autenticación y Autorización   <br>●         Validación de Datos de Producto   <br>●         Gestión de Imágenes y Multimedia   <br>●         Categorización y Organización   <br>●         Control de Precios y   Disponibilidad   <br>●         Gestión de Variaciones de Producto
 Descripción | La acción de   registrar productos implica la incorporación de nuevos productos al sistema   con el objetivo de que estén disponibles para su visualización y, en muchos   casos, para su compra por parte de los clientes.
 Precondición | El usuario que intenta registrar un producto   debe estar autenticado en el sistema, lo que significa que ha iniciado sesión   con credenciales válidas
 Secuencia   normal | Paso | Acción
@@ -198,23 +201,27 @@ Rendimiento | Paso | Cola de   tiempo
 7 | 20 segundos
 Frecuencia esperada | 1000 veces / semana
 Comentarios | Ninguno
+<br>
+<br>
+<br>
 
 
 
 
+### RF-06 BAJA DE   PRODUCTOS (ELIMINAR PRODUCTOS)
 
-RF-06 BAJA DE   PRODUCTOS (ELIMINAR PRODUCTOS)
-
+<br>
 
 
 ![image](https://github.com/isaireyesp1/ejercicio1/assets/80172078/62788284-0258-44e0-a4d7-7bfbef2e4b1e)
 
+<br>
 
 
 RF-06 | BAJA DE   PRODUCTOS (ELIMINAR PRODUCTOS)
 -- | --
-Objetivos   asociados | ●         Mejora de la Experiencia del Cliente   ●         Cumplimiento Regulatorio   ●         Eliminación de Productos No Rentables   ●         Ajuste de la Estrategia de Productos   ●         Mejora de la Organización del Catálogo   ●         Protección de Datos Sensibles
-Requisitos   asociados | ●         Autenticación y Autorización   ●         Selección de Productos a Eliminar   ●         Confirmación de Eliminación   ●         Cumplimiento Regulatorio
+Objetivos   asociados | ●         Mejora de la Experiencia del Cliente   <br>●         Cumplimiento Regulatorio   <br>●         Eliminación de Productos No Rentables   <br>●         Ajuste de la Estrategia de Productos   <br>●         Mejora de la Organización del Catálogo   <br>●         Protección de Datos Sensibles
+Requisitos   asociados | ●         Autenticación y Autorización   <br>●         Selección de Productos a Eliminar   <br>●         Confirmación de Eliminación   <br>●         Cumplimiento Regulatorio
 Descripción | Se refiere a la   función que permite a los usuarios autorizados, generalmente administradores   o vendedores, quitar productos específicos del catálogo de productos de la   plataforma.
 Precondición | El sistema debe verificar que el usuario   tenga los permisos necesarios para realizar la acción de eliminar productos.   Esto implica comprobar si el usuario es un administrador o un usuario   autorizado para realizar esta tarea.
 Secuencia   normal | Paso | Acción
@@ -233,24 +240,26 @@ Comentarios | Ninguno
 
 
 
+<br>
+<br>
+<br>
 
 
+### RF-07 MODIFICAR   DATOS DEL PRODUCTO
 
-RF-07 MODIFICAR   DATOS DEL PRODUCTO
-
-
+<br>
 
 
 ![image](https://github.com/isaireyesp1/ejercicio1/assets/80172078/08b25b06-864d-40b2-a2d7-f5cf22257174)
 
-
+<br>
 
 
 
 RF-07 | MODIFICAR   DATOS DEL PRODUCTO
 -- | --
-Objetivos   asociados | ●         Actualización de la Información del Producto   ●         Mejora de la Presentación del Producto   ●         Cumplimiento de Regulaciones y Estándares   ●         Optimización de la Estrategia de Precios   ●         Gestión de Variantes de Producto    ●         Control de Inventario
-Requisitos   asociados | ●         Autenticación y Autorización   ●         Selección de Producto y Campos   Editables   ●         Validación de Datos de Producto   ●         Protección de Datos Sensibles
+Objetivos   asociados | ●         Actualización de la Información del Producto   <br>●         Mejora de la Presentación del Producto   <br>●         Cumplimiento de Regulaciones y Estándares   <br>●         Optimización de la Estrategia de Precios   <br>●         Gestión de Variantes de Producto    <br>●         Control de Inventario
+Requisitos   asociados | ●         Autenticación y Autorización   <br>●         Selección de Producto y Campos   Editables   <br>●         Validación de Datos de Producto   <br>●         Protección de Datos Sensibles
 Descripción | Se refiere a la   función que permite a los usuarios autorizados actualizar y editar la   información relacionada con un producto específico en el catálogo de   productos
 Precondición | Los usuarios   que intentan modificar datos de productos deben estar autenticados en el   sistema, lo que significa que han iniciado sesión con credenciales válidas
 Secuencia   normal | Paso | Acción
@@ -268,25 +277,28 @@ Rendimiento | Paso | Cola de   tiempo
 7 | 100 segundos
 Frecuencia   esperada | 100 veces / semana
 Comentarios | Ninguno
+<br>
+<br>
+<br>
 
 
 
 
+### RF-08 CONSULTAR   PRODUCTOS
 
-RF-08 CONSULTAR   PRODUCTOS
-
+<br>
 
 
 
 ![image](https://github.com/isaireyesp1/ejercicio1/assets/80172078/836616dd-3926-4209-b4a6-2c4643438645)
 
-  
+ <br> 
 
 
 RF-08 | CONSULTAR   PRODUCTOS
 -- | --
-Objetivos   asociados | ●         Visualización de Información de Producto   ●         Búsqueda Eficiente de Productos   ●         Comparación de Productos   ●         Acceso a Disponibilidad en Tiempo Real   ●         Facilitar la Experiencia del Cliente
-Requisitos   asociados | ●         Acceso a la Base de Datos de Productos   ●         Interfaz de Usuario Intuitiva   ●         Motor de Búsqueda Eficiente   ●         Información Actualizada   ●         Comparación de Productos
+Objetivos   asociados | ●         Visualización de Información de Producto   <br>●         Búsqueda Eficiente de Productos   <br>●         Comparación de Productos   <br>●         Acceso a Disponibilidad en Tiempo Real   <br>●         Facilitar la Experiencia del Cliente
+Requisitos   asociados | ●         Acceso a la Base de Datos de Productos   <br>●         Interfaz de Usuario Intuitiva   <br>●         Motor de Búsqueda Eficiente   <br>●         Información Actualizada   <br>●         Comparación de Productos
 Descripción | Se refiere a la   capacidad de los usuarios de una tienda en línea o sistema de gestión de   productos para buscar, ver y acceder a información detallada sobre los   productos disponibles en el catálogo.
 Precondición | Los usuarios   deben tener una conexión a Internet activa para acceder al sistema en línea y   consultar los productos.   El sistema de   gestión de productos, incluyendo la base de datos de productos y la interfaz   de usuario, debe estar en funcionamiento y disponible para su uso.
 Secuencia   normal | Paso | Acción
@@ -304,24 +316,27 @@ Rendimiento | Paso | Cola de   tiempo
 Frecuencia   esperada | 1000 veces / semana
 Comentarios | Ninguno
 
+<br>
+<br>
+<br>
 
 
 
+### RF-09 ALTA DE   VENTA (REGISTRAR VENTA)
 
-RF-09 ALTA DE   VENTA (REGISTRAR VENTA)
-
-
+<br>
 
 
 ![image](https://github.com/isaireyesp1/ejercicio1/assets/80172078/4757d4ed-ab8a-4954-a8ba-e716b6fdb796)
 
+<br>
 
 
 
 RF-09 | ALTA DE   VENTA (REGISTRAR VENTA)
 -- | --
-Objetivos   asociados | ●         Registro de Transacción   ●         Actualización de Inventario   ●         Cálculo de Precio Total   ●         Procesamiento de Pagos   ●         Generación de Recibos o Facturas   ●         Seguimiento de Ventas
-Requisitos   asociados | ●         Interfaz de Usuario Intuitiva   ●         Captura de Detalles de Producto   ●         Cálculo de Precio Total   ●         Gestión de Inventario   ●         Procesamiento de Pagos   ●         Generación de Recibos o Facturas
+Objetivos   asociados | ●         Registro de Transacción   <br>●         Actualización de Inventario   <br>●         Cálculo de Precio Total   <br>●         Procesamiento de Pagos   <br>●         Generación de Recibos o Facturas   <br>●         Seguimiento de Ventas
+Requisitos   asociados | ●         Interfaz de Usuario Intuitiva   <br>●         Captura de Detalles de Producto   <br>●         Cálculo de Precio Total   <br>●         Gestión de Inventario   <br>●         Procesamiento de Pagos   <br>●         Generación de Recibos o Facturas
 Descripción | Se refiere al   proceso de documentar y registrar una transacción comercial en un sistema de   gestión de ventas y transacciones. Esta acción implica la captura de detalles   sobre los productos o servicios vendidos, el cálculo del precio total de la   venta, la actualización del inventario, el procesamiento de pagos y la   generación de documentos como recibos o facturas.
 Precondición | Si el usuario   está registrado en la tienda en línea, inicia sesión en su cuenta. Si no,   puede continuar como invitado.
 Secuencia   normal | Paso | Acción
@@ -338,24 +353,26 @@ Rendimiento | Paso | Cola de   tiempo
 Frecuencia   esperada | 2000 veces / semana
 Comentarios | Ninguno
 
+<br>
+<br>
+<br>
 
 
 
 
+### RF-10 BAJA DE   VENTA (ELIMINAR VENTA)
 
-RF-10 BAJA DE   VENTA (ELIMINAR VENTA)
-
-
+<br>
 
 ![image](https://github.com/isaireyesp1/ejercicio1/assets/80172078/5c0a0381-bee1-4882-a98e-62897ce67d14)
 
- 
+<br>
 
 
 RF-10 | BAJA DE   VENTA (ELIMINAR VENTA)
 -- | --
-Objetivos   asociados | ●         Corrección de Errores   ●         Gestión de Devoluciones   ●         Mantenimiento del Historial de Ventas   ●         Cumplimiento de Políticas de Devolución   ●         Protección de Datos de Pago
-Requisitos   asociados | ●         Identificación de la Venta a   Eliminar   ●         Autenticación y Autorización   ●         Verificación de Razonabilidad   ●         Registro de Auditoría   ●         Cumplimiento de Políticas Internas
+Objetivos   asociados | ●         Corrección de Errores   <br>●         Gestión de Devoluciones   <br>●         Mantenimiento del Historial de Ventas   <br>●         Cumplimiento de Políticas de Devolución   <br>●         Protección de Datos de Pago
+Requisitos   asociados | ●         Identificación de la Venta a   Eliminar   <br>●         Autenticación y Autorización   <br>●         Verificación de Razonabilidad   <br>●         Registro de Auditoría   <br>●         Cumplimiento de Políticas Internas
 Descripción | Se refiere a la   capacidad de un sistema de gestión de ventas y transacciones para permitir a   los usuarios, generalmente personal autorizado, eliminar una transacción de   venta previamente registrada en el sistema
 Precondición | El sistema de   gestión de ventas y transacciones debe estar operativo y disponible para su   uso. El sistema debe estar en línea y accesible.
 Secuencia   normal | Paso | Acción
@@ -373,22 +390,24 @@ Rendimiento | Paso | Cola de   tiempo
 Frecuencia   esperada | 2000 veces / semana
 Comentarios | Ninguno
 
+<br>
+<br>
+<br>
 
 
 
+### RF-11 MODIFICAR   DATOS DE LA VENTA
 
-RF-11 MODIFICAR   DATOS DE LA VENTA
-
-
+<br>
 
 ![image](https://github.com/isaireyesp1/ejercicio1/assets/80172078/1b8222b0-63bd-4adb-b052-fcd17a0c887a)
-
+<br>
 
 
 RF-11 | MODIFICAR   DATOS DE LA VENTA
 -- | --
-Objetivos   asociados | ●         Corrección de Errores   ●         Gestión de Devoluciones y Cambios   ●         Mantenimiento del Historial de Ventas   ●         Registro de Auditoría   ●         Actualización de Inventarios
-Requisitos   asociados | ●         Identificación de la Venta a   Modificar   ●         Autenticación y Autorización   ●         Verificación de Razonabilidad   ●         Registro de Auditoría   ●         Cumplimiento de Políticas Internas
+Objetivos   asociados | ●         Corrección de Errores   <br>●         Gestión de Devoluciones y Cambios   <br>●         Mantenimiento del Historial de Ventas   <br>●         Registro de Auditoría   <br>●         Actualización de Inventarios
+Requisitos   asociados | ●         Identificación de la Venta a   Modificar   <br>●         Autenticación y Autorización   <br>●         Verificación de Razonabilidad   <br>●         Registro de Auditoría   <br>●         Cumplimiento de Políticas Internas
 Descripción | Se refiere a la   capacidad de un sistema de gestión de ventas y transacciones para permitir a   los usuarios realizar cambios en los detalles de una venta previamente   registrada en el sistema
 Precondición | Permite a los   usuarios corregir errores cometidos al ingresar una venta, como selecciones   incorrectas de productos, precios erróneos o cantidades inexactas.
 Secuencia   normal | Paso | Acción
@@ -405,27 +424,31 @@ Rendimiento | Paso | Cola de   tiempo
 Frecuencia   esperada | 50 veces / semana
 Comentarios | Ninguno
 
+<br>
+<br>
+<br>
 
 
 
 
 
 
-RF-12 CONSULTAR   VENTAS
+### RF-12 CONSULTAR   VENTAS
 
+<br>
 
 
 
 ![image](https://github.com/isaireyesp1/ejercicio1/assets/80172078/bb1a24d7-f9df-4492-a795-c92a2a467b28)
 
-
+<br>
 
 
 
 RF-12 | CONSULTAR   VENTAS
 -- | --
-Objetivos   asociados | ●         Acceso a Datos de Ventas   ●         Búsqueda y Filtro Efectivos   ●         Visualización de Detalles   ●         Resumen de Ventas   ●         Seguimiento de Estado de Ventas   ●         Generación de Informes
-Requisitos   asociados | ●         Interfaz de Usuario Intuitiva   ●         Búsqueda y Filtro Avanzados   ●         Visualización de Detalles de   Ventas   ●         Generación de Informes   ●         Velocidad y Rendimiento
+Objetivos   asociados | ●         Acceso a Datos de Ventas   <br>●         Búsqueda y Filtro Efectivos   <br>●         Visualización de Detalles   <br>●         Resumen de Ventas   <br>●         Seguimiento de Estado de Ventas   <br>●         Generación de Informes
+Requisitos   asociados | ●         Interfaz de Usuario Intuitiva   <br>●         Búsqueda y Filtro Avanzados   <br>●         Visualización de Detalles de   Ventas   <br>●         Generación de Informes   <br>●         Velocidad y Rendimiento
 Descripción | Se refiere a la   capacidad de un sistema de gestión de ventas y transacciones de permitir a   los usuarios acceder y obtener información detallada sobre las ventas   registradas en el sistema
 Precondición | El usuario que   intenta consultar las ventas debe haber iniciado sesión en su cuenta en el   sistema y estar debidamente autenticado. Esto garantiza que solo el personal   autorizado tenga acceso a esta función.
 Secuencia   normal | Paso | Acción
