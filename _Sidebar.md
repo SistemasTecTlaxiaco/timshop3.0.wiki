@@ -1,12 +1,12 @@
-# [HOME](https://github.com/isaireyesp1/ejercicio1/wiki)
+# [HOME](https://github.com/SistemasTecTlaxiaco/timshop3.0/wiki)
 ## **Bienvenida**
 ## **Links**
 ___
 # Proyecto Final
 
 ## [Productos DRS Inicio ](https://github.com/SistemasTecTlaxiaco/timshop3.0/wiki/Productos-DRS)
-## [Portada ](https://github.com/isaireyesp1/ejercicio1/wiki/Portada)
-## [Índice](https://github.com/isaireyesp1/ejercicio1/wiki/Indice)
+## [Portada ](https://github.com/SistemasTecTlaxiaco/timshop3.0/wiki/Portada)
+## [Índice](https://github.com/SistemasTecTlaxiaco/timshop3.0/wiki/Indice)
 
 ## [Participantes del Proyecto](https://github.com/isaireyesp1/ejercicio1/wiki/Participantes-del-Proyecto)
 ## [Descripción del Sistema Actual ](https://github.com/isaireyesp1/ejercicio1/wiki/Descripci%C3%B3n-del-Sistema)
