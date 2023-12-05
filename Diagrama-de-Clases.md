@@ -21,12 +21,15 @@
 
 
 
-Requisitos   usuales | ●           Registrar productos   <br>●           Modificar productos   <br>●           Consultar productos   <br>●           Eliminar productos
+Requisitos   usuales |●           Registrar productos   <br>●           Modificar productos   <br>●           Consultar productos   <br>●           Eliminar productos
 -- | --
 Descripción | El sistema deberá almacenar   información de los productos
 Datos   específicos | ●           Id producto   <br>●           Nombre   <br>●           Descripción    <br>●           Existencia   <br>●           Precio unitario
 
+
 <br>
+
+
 
 
 ![image](https://github.com/isaireyesp1/ejercicio1/assets/80172078/4b086e1b-2aab-41b8-8882-a4c93a771524)
