@@ -3,7 +3,7 @@
 
 
 
-###  **CATALOGO DE REQUISITOS DEL SISTEMA** 
+
 
 <br>
 
