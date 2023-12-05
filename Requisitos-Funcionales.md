@@ -1,14 +1,20 @@
+<div align="center">
+<br>
+<br>
+
 ![image](https://github.com/isaireyesp1/ejercicio1/assets/80172078/dc8c7e1b-5345-445c-a7ef-1db8cdd2d732)
 
+<br>
+<br>
 
-RF-01 ALTA DE   USUARIO (REGISTRAR USUARIOS)
+### RF-01 ALTA DE   USUARIO (REGISTRAR USUARIOS)
 
-
+<br>
 
 
 ![image](https://github.com/isaireyesp1/ejercicio1/assets/80172078/7d7ac3a8-fa9b-44bc-b9b6-a4eec1b7e776)
 
-
+<br>
 
 RF-01 | REGISTRAR   USUARIOS
 -- | --
@@ -17,16 +23,18 @@ Descripción | El sistema   realizara el registro de los Usuarios
 Estabilidad | Alta
 Comentarios | Ninguno
 
+<br>
+<br>
 
 
 
+### RF-02 BAJA DE   LOS USUARIOS (ELIMINAR USUARIOS)
 
-RF-02 BAJA DE   LOS USUARIOS (ELIMINAR USUARIOS)
-
-
+<br>
 
 ![image](https://github.com/isaireyesp1/ejercicio1/assets/80172078/34976140-c93f-40b1-959c-2dac01e86433)
 
+<br>
 
 
 RF-02 | ELIMINAR   USUARIOS
@@ -36,19 +44,20 @@ Descripción | El sistema   realizara la eliminación de los Usuarios
 Estabilidad | Alta
 Comentarios | Ninguno
 
+<br>
+<br>
 
 
+### RF-03  MODIFICACIÓN   DE LOS DATOS DE LOS USUARIOS
 
-RF-03  MODIFICACIÓN   DE LOS DATOS DE LOS USUARIOS
-
-
+<br>
 
 
 
 ![image](https://github.com/isaireyesp1/ejercicio1/assets/80172078/0b09dab6-68f5-4cd3-91fe-d7845919dea2)
 
 
-   
+<br>   
 	
 
 RF-03 | MODIFICAR   USUARIOS
@@ -59,17 +68,18 @@ Estabilidad | Alta
 Comentarios | Ninguno
 
 
+<br>
+<br>
 
 
+### RF-04 CONSULTAR   USUARIOS
 
-RF-04 CONSULTAR   USUARIOS
-
-
+<br>
 
 ![image](https://github.com/isaireyesp1/ejercicio1/assets/80172078/72f386c0-bfef-4812-9f24-2dff49e050ed)
 
 
-
+<br>
 
 RF-04 | CONSULTAR   USUARIOS
 -- | --
@@ -79,7 +89,7 @@ Estabilidad | Alta
 Comentarios | Ninguno
 
 
-
+<br>
 
 
 
