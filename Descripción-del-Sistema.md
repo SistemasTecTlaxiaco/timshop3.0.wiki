@@ -1,4 +1,6 @@
-# **DESCRIPCION DEL SISTEMA**
+<br>
+<br>
+
 
 En el dinámico escenario del comercio electrónico, la implementación de un sistema de venta de productos en línea basado en la web 3.0 representa una evolución significativa en la manera en que los consumidores interactúan y realizan transacciones en línea. Este innovador sistema no solo proporciona una plataforma de compras en línea eficiente, sino que también incorpora características distintivas de la web 3.0 para mejorar la personalización, la inteligencia y la participación del usuario.
 
