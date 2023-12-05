@@ -153,17 +153,18 @@ Estabilidad | Alta
 Comentarios | Ninguno
 
 <br>
+<br>
 
 
 
-RF-08 CONSULTAR   PRODUCTOS
+### RF-08 CONSULTAR   PRODUCTOS
 
-
+<br>
 
 
 ![image](https://github.com/isaireyesp1/ejercicio1/assets/80172078/836616dd-3926-4209-b4a6-2c4643438645)
 
-  
+<br>
 
 
 RF-08 | CONSULTAR   PRODUCTOS
@@ -173,18 +174,19 @@ Descripción | El sistema   realizara la búsqueda de los Productos
 Estabilidad | Alta
 Comentarios | Ninguno
 
+<br>
+<br>
 
 
 
-
-RF-09 ALTA DE   VENTA (REGISTRAR VENTA)
-
+### RF-09 ALTA DE   VENTA (REGISTRAR VENTA)
 
 
+<br>
 
 ![image](https://github.com/isaireyesp1/ejercicio1/assets/80172078/4757d4ed-ab8a-4954-a8ba-e716b6fdb796)
 
-
+<br>
 
 
 RF-09 | REGISTRAR   VENTA
@@ -194,17 +196,18 @@ Descripción | El sistema   realizara el registro de las Ventas
 Estabilidad | Alta
 Comentarios | Ninguno
 
+<br>
+<br>
 
 
 
+### RF-10 BAJA DE   VENTA (ELIMINAR VENTA)
 
-RF-10 BAJA DE   VENTA (ELIMINAR VENTA)
-
-
+<br>
 
 ![image](https://github.com/isaireyesp1/ejercicio1/assets/80172078/5c0a0381-bee1-4882-a98e-62897ce67d14)
 
- 
+<br> 
 
 
 RF-10 | ELIMINAR   VENTA
@@ -215,17 +218,18 @@ Estabilidad | Alta
 Comentarios | Ninguno
 
 
+<br>
+<br>
 
 
 
+### RF-11 MODIFICAR   DATOS DE LA VENTA
 
-RF-11 MODIFICAR   DATOS DE LA VENTA
-
-
+<br>
 
 ![image](https://github.com/isaireyesp1/ejercicio1/assets/80172078/1b8222b0-63bd-4adb-b052-fcd17a0c887a)
 
-
+<br>
 
 RF-11 | MODIFICAR   VENTA
 -- | --
@@ -235,20 +239,21 @@ Estabilidad | Alta
 Comentarios | Ninguno
 
 
+<br>
+<br>
 
 
 
 
 
+### RF-12 CONSULTAR   VENTAS
 
-RF-12 CONSULTAR   VENTAS
-
-
+<br>
 
 
 ![image](https://github.com/isaireyesp1/ejercicio1/assets/80172078/bb1a24d7-f9df-4492-a795-c92a2a467b28)
 
-
+<br>
 
 
 RF-12 | CONSULTAR   VENTA
