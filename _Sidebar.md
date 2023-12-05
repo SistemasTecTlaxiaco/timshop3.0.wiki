@@ -1,5 +1,5 @@
 # [HOME](https://github.com/SistemasTecTlaxiaco/timshop3.0/wiki)
-## **Bienvenida**
+## **Bienvenido**
 
 ___
 # Proyecto Final
