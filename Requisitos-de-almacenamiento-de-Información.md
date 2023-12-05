@@ -1,17 +1,19 @@
-<p class=MsoNormal><b style='mso-bidi-font-weight:normal'><span
-style='font-family:"Arial",sans-serif;mso-fareast-font-family:Arial'>REQUISITOS
-DE INFORMACION <o:p></o:p></span></b></p>
-
-<p class=MsoNormal><b style='mso-bidi-font-weight:normal'><span
-style='font-family:"Arial",sans-serif;mso-fareast-font-family:Arial'><o:p>&nbsp;</o:p></span></b></p>
+<br>
+<br>
 
 ![image](https://github.com/isaireyesp1/ejercicio1/assets/80172078/c2a50faf-aa86-44eb-9589-a3d50c157d93)
 
- RI-01 GESTIONAR   USUARIOS
+<br>
+<br>
+
+##  RI-01 GESTIONAR   USUARIOS
+
+<br>
 
 
 
 ![image](https://github.com/isaireyesp1/ejercicio1/assets/80172078/4cce5a35-c9d6-405a-b1c3-a6bd50491b86)
+<br>
 
 RI-01 | GESTIONAR   USUARIOS
 -- | --
@@ -23,6 +25,8 @@ Intervalo temporal | Solo presente
 Estabilidad | Alta
 Comentarios | Ninguno
 
+<br>
+<br>
 
 
 
@@ -33,9 +37,11 @@ Comentarios | Ninguno
 
 
 RI-02 GESTIONAR   VENTAS
+<br>
 
 
 ![image](https://github.com/isaireyesp1/ejercicio1/assets/80172078/be4c4c2a-3c23-4b40-904c-0771763cfd8a)
+<br>
 
 
 RI-02 | GESTIONAR   VENTAS
@@ -48,12 +54,15 @@ Intervalo temporal | Solo presente
 Estabilidad | Alta
 Comentarios | Ninguno
 
+<br>
+<br>
 
 
 
 
 
 RI-03 GESTIONAR   PRODUCTOS
+
 
 
 
