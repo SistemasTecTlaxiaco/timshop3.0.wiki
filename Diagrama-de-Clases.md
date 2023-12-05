@@ -2,9 +2,11 @@
 
 <body lang=ES-MX style='tab-interval:35.4pt;word-wrap:break-word'>
 <!--StartFragment-->
+<div align="center">
 
 
-# **DIAGRAMA DE CLASES**
+<br>
+<br>
 
 ![image](https://github.com/isaireyesp1/ejercicio1/assets/80172078/fb82d70f-f7ec-4174-862c-fcbd620e0c5c)
 
@@ -68,6 +70,7 @@ Datos   específicos | ·           Id Usuario   ·           No
 ![image](https://github.com/isaireyesp1/ejercicio1/assets/80172078/740e9c89-15d3-4c0c-b6b4-af3175797945)
 
 
+</div>
 
 <!--EndFragment-->
 </body>
