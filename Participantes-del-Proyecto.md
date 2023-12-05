@@ -1,9 +1,9 @@
 # **PARTICIPANTES DEL PROYECTO**
 
 
- | **Rol** | **Nombre** | 
+ | **Usuario** | **Nombre** | 
   |------------|-----|
-  |@| Isai Reyes Peña
-  |@| Eduardo Tomas Feria Ortiz
-  |@| Irving Zarate Reyes
+  |@isaireyesp1| Isai Reyes Peña
+  |@ToniDepp| Eduardo Tomas Feria Ortiz
+  |@irving1989| Irving Zarate Reyes
   
