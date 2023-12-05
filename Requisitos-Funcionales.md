@@ -90,17 +90,18 @@ Comentarios | Ninguno
 
 
 <br>
+<br>
 
 
 
-RF-05 ALTA DE   PRODUCTOS (REGISTRAR PRODUCTOS)
+### RF-05 ALTA DE   PRODUCTOS (REGISTRAR PRODUCTOS)
 
-
+<br>
 
 
 ![image](https://github.com/isaireyesp1/ejercicio1/assets/80172078/8eaf469d-6bd6-474a-a980-c98e6e178c7b)
 
-
+<br>
 
 RF-05 | REGISTRAR   PRODUCTOS
 -- | --
@@ -109,16 +110,17 @@ Descripción | El sistema   realizara el registro de los Productos
 Estabilidad | Alta
 Comentarios | Ninguno
 
+<br>
+<br>
 
 
+### RF-06 BAJA DE   PRODUCTOS (ELIMINAR PRODUCTOS)
 
-RF-06 BAJA DE   PRODUCTOS (ELIMINAR PRODUCTOS)
-
-
+<br>
 
 ![image](https://github.com/isaireyesp1/ejercicio1/assets/80172078/62788284-0258-44e0-a4d7-7bfbef2e4b1e)
 
-
+<br>
 
 RF-06 | ELIMINAR   PRODUCTOS
 -- | --
@@ -127,18 +129,19 @@ Descripción | El sistema   realizara la eliminación de los Productos
 Estabilidad | Alta
 Comentarios | Ninguno
 
+<br>
+<br>
 
 
 
+### RF-07 MODIFICAR   DATOS DEL PRODUCTO
 
-RF-07 MODIFICAR   DATOS DEL PRODUCTO
-
-
+<br>
 
 
 ![image](https://github.com/isaireyesp1/ejercicio1/assets/80172078/08b25b06-864d-40b2-a2d7-f5cf22257174)
 
-
+<br>
 
 
 
@@ -149,7 +152,7 @@ Descripción | El sistema   guardara la modificación de los Productos
 Estabilidad | Alta
 Comentarios | Ninguno
 
-
+<br>
 
 
 
