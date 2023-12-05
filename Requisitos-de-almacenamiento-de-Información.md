@@ -1,3 +1,5 @@
+<div align="center">
+
 <br>
 <br>
 
@@ -36,7 +38,7 @@ Comentarios | Ninguno
 
 
 
-RI-02 GESTIONAR   VENTAS
+## RI-02 GESTIONAR   VENTAS
 <br>
 
 
@@ -61,13 +63,14 @@ Comentarios | Ninguno
 
 
 
-RI-03 GESTIONAR   PRODUCTOS
+## RI-03 GESTIONAR   PRODUCTOS
 
-
+<br>
 
 
 ![image](https://github.com/isaireyesp1/ejercicio1/assets/80172078/ae52da52-5855-42ba-905b-389068d15581)
 
+<br>
 
 RI-03 | GESTIONAR   PRODUCTOS
 -- | --
@@ -82,6 +85,7 @@ Comentarios | Ninguno
 
 
 
+</div>
 
 <!--EndFragment-->
 </body>
