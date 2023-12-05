@@ -4,7 +4,7 @@
 ___
 # Proyecto Final
 
-## [Productos DRS Inicio ](https://github.com/isaireyesp1/ejercicio1/wiki/Productos-DRS-Inicio)
+## [Productos DRS Inicio ](https://github.com/SistemasTecTlaxiaco/timshop3.0/wiki/Productos-DRS)
 ## [Portada ](https://github.com/isaireyesp1/ejercicio1/wiki/Portada)
 ## [Índice](https://github.com/isaireyesp1/ejercicio1/wiki/Indice)
 
