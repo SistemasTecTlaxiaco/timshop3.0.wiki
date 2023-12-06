@@ -24,8 +24,8 @@
 
 RF-01 | ALTA DE   USUARIO (REGISTRAR USUARIOS)
 -- | --
-Objetivos   asociados | Aumentar la base de usuarios
-Requisitos   asociados | Recopilar la información del usuario
+Objetivos   asociados | OBJ-02 Aumentar la base de usuarios
+Requisitos   asociados | RI-01 Recopilar la información del usuario
 Descripción | Permite a los clientes registrarse, crear una   cuenta y gestionar sus datos personales.
 Precondición | El solicitante no es un usuario que esta registrado e intenta   registrarse en la plataforma.
 Secuencia   normal | Paso | Acción
