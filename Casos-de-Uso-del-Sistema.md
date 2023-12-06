@@ -24,8 +24,8 @@
 
 RF-01 | ALTA DE   USUARIO (REGISTRAR USUARIOS)
 -- | --
-Objetivos   asociados | **OBJ-02** Aumentar la base de usuarios
-Requisitos   asociados | **RI-01** Recopilar la información del usuario
+Objetivos   asociados | **OBJ-02** -- Aumentar la base de usuarios
+Requisitos   asociados | **RI-01** -- Recopilar la información del usuario
 Descripción | Permite a los clientes registrarse, crear una   cuenta y gestionar sus datos personales.
 Precondición | El solicitante no es un usuario que esta registrado e intenta   registrarse en la plataforma.
 Secuencia   normal | Paso | Acción
@@ -66,8 +66,8 @@ Comentarios | Ninguno
 
 RF-02 | BAJA DE   LOS USUARIOS (ELIMINAR USUARIOS)
 -- | --
-Objetivos   asociados | **OBJ-02** ●         Gestión de la Base de Datos.  <br>**OBJ-02** ●         Seguridad de Datos. <br>  **OBJ-02**●         Cumplimiento Normativo. <br> **OBJ-02** ●         Reducción de Cargas del Servidor.  <br> **OBJ-02**●         Liberación de Nombres de Usuario. <br>  **OBJ-02**●         Ahorro de Recursos. <br>  **OBJ-02**●         Seguridad Informática.
-Requisitos   asociados | **RI-02**●         Autenticación del Administrador. <br>  **RI-01**●         Confirmación de Eliminación.  <br> **RI-02**●         Registros de Auditoría.   <br>**RI-02**●         Proceso de Eliminación Segura.   <br>**RI-01**●         Notificación al Usuario.   <br>**RI-01**●         Cumplimiento Legal.   <br>**RI-01**●         Permisos y Roles de Usuario.
+Objetivos   asociados | **OBJ-02** -- ●         Gestión de la Base de Datos.  <br>**OBJ-02** -- ●         Seguridad de Datos. <br>  **OBJ-02**● --          Cumplimiento Normativo. <br> **OBJ-02** -- ●         Reducción de Cargas del Servidor.  <br> **OBJ-02** -- ●         Liberación de Nombres de Usuario. <br>  **OBJ-02** -- ●         Ahorro de Recursos. <br>  **OBJ-02** -- ●         Seguridad Informática.
+Requisitos   asociados | **RI-02** -- ●         Autenticación del Administrador. <br>  **RI-01** -- ●         Confirmación de Eliminación.  <br> **RI-02** -- ●         Registros de Auditoría.   <br>**RI-02** -- ●         Proceso de Eliminación Segura.   <br>**RI-01** -- ●         Notificación al Usuario.   <br>**RI-01** -- ●         Cumplimiento Legal.   <br>**RI-01** -- ●         Permisos y Roles de Usuario.
 Descripción | La eliminación   de usuarios es una funcionalidad crítica en cualquier sistema que involucre   registros de usuario. A través de esta acción, los administradores pueden   retirar cuentas de usuarios por diversas razones, como cuentas inactivas,   cuentas duplicadas, violaciones de políticas de la plataforma o peticiones de   los propios usuarios.
 Precondición | El usuario que realiza la acción de   eliminación debe estar autenticado y tener los permisos adecuados. Esto   podría requerir que el usuario sea un administrador o tenga un rol específico   que le permita realizar esta acción.
 Secuencia   normal | Paso | Acción
@@ -105,8 +105,8 @@ Comentarios | Ninguno
 
 RF-03 | MODIFICACIÓN   DE LOS DATOS DE LOS USUARIOS
 -- | --
-Objetivos   asociados |**OBJ-02** ●         Mantener Datos Precisos.   <br>**OBJ-02**●         Mejorar la Experiencia del Usuario.   <br>●**OBJ-02**         Cumplir con la Regulación de Privacidad.   <br>**OBJ-02**●         Proteger la Seguridad de la Cuenta.   <br>**OBJ-02**●         Mantener el Perfil del Usuario.   <br>**OBJ-02**●         Registrar Cambios.   <br>**OBJ-02**●         Reducción de la Carga de Soporte al Cliente.
-Requisitos   asociados | **RI-01**●         Autenticación y Autorización   <br>**RI-01**●         Confirmación de Identidad   <br>**RI-01**●         Validación de Datos de Entrada   <br>**RI-01**●         Historial de Cambios   <br>**RI-01**●         Notificación de Cambios   <br>**RI-01**●         Cumplimiento Legal y de Privacidad
+Objetivos   asociados |**OBJ-02** -- ●         Mantener Datos Precisos.   <br>**OBJ-02** -- ●         Mejorar la Experiencia del Usuario.   <br>**OBJ-02** -- ●         Cumplir con la Regulación de Privacidad.   <br>**OBJ-02** -- ●         Proteger la Seguridad de la Cuenta.   <br>**OBJ-02** -- ●         Mantener el Perfil del Usuario.   <br>**OBJ-02** -- ●         Registrar Cambios.   <br>**OBJ-02** -- ●         Reducción de la Carga de Soporte al Cliente.
+Requisitos   asociados | **RI-01** -- ●         Autenticación y Autorización   <br>**RI-01** -- ●         Confirmación de Identidad   <br>**RI-01** -- ●         Validación de Datos de Entrada   <br>**RI-01** -- ●         Historial de Cambios   <br>**RI-01** -- ●         Notificación de Cambios   <br>**RI-01** -- ●         Cumplimiento Legal y de Privacidad
 Descripción | Permite a los usuarios y/o administradores   actualizar, editar o cambiar la información personal y de perfil de un   usuario registrado en la plataforma. Esta acción es fundamental para mantener   los perfiles de usuario actualizados, corregir datos erróneos y garantizar la   precisión de la información en el sistema.
 Precondición | El usuario que   intenta modificar sus datos debe estar autenticado y haber iniciado sesión en   su cuenta.
 Secuencia   normal | Paso | Acción
@@ -144,8 +144,8 @@ Comentarios | Ninguno
 
 RF-04 | CONSULTAR   USUARIOS
 -- | --
-Objetivos   asociados |**OBJ-02** ●         Acceso a la Información de Usuario   <br>**OBJ-02**●         Visualización de Perfiles   <br>**OBJ-02**●         Búsqueda Eficiente   <br>**OBJ-02**●         Gestión de Cuentas de Usuario   <br>**OBJ-02**●         Atención al Cliente   <br>**OBJ-02**●         Personalización de la Experiencia del Usuario   <br>**OBJ-02**●         Segmentación de Usuarios
-Requisitos   asociados |**RI-01** ●         Autenticación y Autorización   <br>**RI-01**●         Protección de Datos Personales   <br>**RI-01**●         Control de Acceso Granular   <br>**RI-01**●         Búsqueda Eficiente   <br>**RI-01**●         Registro de Auditoría   <br>**RI-01**●         Protección contra la Exposición de   Datos Sensibles
+Objetivos   asociados |**OBJ-02** -- ●         Acceso a la Información de Usuario   <br>**OBJ-02** -- ●         Visualización de Perfiles   <br>**OBJ-02** -- ●         Búsqueda Eficiente   <br>**OBJ-02** -- ●         Gestión de Cuentas de Usuario   <br>**OBJ-02** -- ●         Atención al Cliente   <br>**OBJ-02** -- ●         Personalización de la Experiencia del Usuario   <br>**OBJ-02** -- ●         Segmentación de Usuarios
+Requisitos   asociados |**RI-01** -- ●         Autenticación y Autorización   <br>**RI-01** -- ●         Protección de Datos Personales   <br>**RI-01** -- ●         Control de Acceso Granular   <br>**RI-01** -- ●         Búsqueda Eficiente   <br>**RI-01** -- ●         Registro de Auditoría   <br>**RI-01** -- ●         Protección contra la Exposición de   Datos Sensibles
 Descripción | se refiere a la función que permite a los   usuarios autorizados y/o administradores acceder y obtener información sobre   los perfiles de usuarios registrados en la plataforma. Esta acción es   fundamental para la gestión de cuentas de usuario y para proporcionar   servicios personalizados
 Precondición | El usuario que intenta consultar la   información de otros usuarios debe estar autenticado de manera segura en el   sistema, lo que significa que ha iniciado sesión con sus credenciales válidas   (nombre de usuario y contraseña o algún otro método de autenticación) y tiene   los permisos necesarios para acceder a la información de usuario.
 Secuencia   normal | Paso | Acción
@@ -182,8 +182,8 @@ Comentarios | Ninguno
 
 RF-05 | ALTA DE   PRODUCTOS (REGISTRAR PRODUCTOS)
 -- | --
-Objetivos   asociados | **OBJ-01**●         Gestión de Inventario   <br>**OBJ-01**●         Publicación de Catálogo   <br>**OBJ-01**●         Información Detallada de Productos   <br>**OBJ-01**●         Categorización y Organización   <br>**OBJ-01**●         Control de Precios y Disponibilidad   <br>**OBJ-01**●         Gestión de Variaciones de Productos
-Requisitos   asociados | **RI-03**●         Autenticación y Autorización   <br>**RI-03**●         Validación de Datos de Producto   <br>**RI-03**●         Gestión de Imágenes y Multimedia   <br>**RI-03**●         Categorización y Organización   <br>**RI-03**●         Control de Precios y   Disponibilidad   <br>**RI-03**●         Gestión de Variaciones de Producto
+Objetivos   asociados | **OBJ-01** -- ●         Gestión de Inventario   <br>**OBJ-01** -- ●         Publicación de Catálogo   <br>**OBJ-01** -- ●         Información Detallada de Productos   <br>**OBJ-01** -- ●         Categorización y Organización   <br>**OBJ-01** -- ●         Control de Precios y Disponibilidad   <br>**OBJ-01** -- ●         Gestión de Variaciones de Productos
+Requisitos   asociados | **RI-03** -- ●         Autenticación y Autorización   <br>**RI-03** -- ●         Validación de Datos de Producto   <br>**RI-03** -- ●         Gestión de Imágenes y Multimedia   <br>**RI-03** -- ●         Categorización y Organización   <br>**RI-03** -- ●         Control de Precios y   Disponibilidad   <br>**RI-03** -- ●         Gestión de Variaciones de Producto
 Descripción | La acción de   registrar productos implica la incorporación de nuevos productos al sistema   con el objetivo de que estén disponibles para su visualización y, en muchos   casos, para su compra por parte de los clientes.
 Precondición | El usuario que intenta registrar un producto   debe estar autenticado en el sistema, lo que significa que ha iniciado sesión   con credenciales válidas
 Secuencia   normal | Paso | Acción
@@ -220,8 +220,8 @@ Comentarios | Ninguno
 
 RF-06 | BAJA DE   PRODUCTOS (ELIMINAR PRODUCTOS)
 -- | --
-Objetivos   asociados | **OBJ-02**●         Mejora de la Experiencia del Cliente   <br>**OBJ-01**●         Cumplimiento Regulatorio   <br>**OBJ-01**●         Eliminación de Productos No Rentables   <br>**OBJ-01**●         Ajuste de la Estrategia de Productos   <br>**OBJ-01**●         Mejora de la Organización del Catálogo   <br>**OBJ-01**●         Protección de Datos Sensibles
-Requisitos   asociados |**RI-03** ●         Autenticación y Autorización   <br>**RI-03**●         Selección de Productos a Eliminar   <br>**RI-03**●         Confirmación de Eliminación   <br>**RI-03**●         Cumplimiento Regulatorio
+Objetivos   asociados | **OBJ-02** -- ●         Mejora de la Experiencia del Cliente   <br>**OBJ-01** -- ●         Cumplimiento Regulatorio   <br>**OBJ-01** -- ●         Eliminación de Productos No Rentables   <br>**OBJ-01** -- ●         Ajuste de la Estrategia de Productos   <br>**OBJ-01** -- ●         Mejora de la Organización del Catálogo   <br>**OBJ-01** -- ●         Protección de Datos Sensibles
+Requisitos   asociados |**RI-03** -- ●         Autenticación y Autorización   <br>**RI-03** -- ●         Selección de Productos a Eliminar   <br>**RI-03** -- ●         Confirmación de Eliminación   <br>**RI-03** -- ●         Cumplimiento Regulatorio
 Descripción | Se refiere a la   función que permite a los usuarios autorizados, generalmente administradores   o vendedores, quitar productos específicos del catálogo de productos de la   plataforma.
 Precondición | El sistema debe verificar que el usuario   tenga los permisos necesarios para realizar la acción de eliminar productos.   Esto implica comprobar si el usuario es un administrador o un usuario   autorizado para realizar esta tarea.
 Secuencia   normal | Paso | Acción
@@ -258,8 +258,8 @@ Comentarios | Ninguno
 
 RF-07 | MODIFICAR   DATOS DEL PRODUCTO
 -- | --
-Objetivos   asociados | **OBJ-01**●         Actualización de la Información del Producto   <br>**OBJ-01**●         Mejora de la Presentación del Producto   <br>**OBJ-01**●         Cumplimiento de Regulaciones y Estándares   <br>**OBJ-01**●         Optimización de la Estrategia de Precios   <br>**OBJ-01**●         Gestión de Variantes de Producto    <br>**OBJ-01**●         Control de Inventario
-Requisitos   asociados | **RI-03**●         Autenticación y Autorización   <br>**RI-03**●         Selección de Producto y Campos   Editables   <br>**RI-03**●         Validación de Datos de Producto   <br>**RI-03**●         Protección de Datos Sensibles
+Objetivos   asociados | **OBJ-01** -- ●         Actualización de la Información del Producto   <br>**OBJ-01** -- ●         Mejora de la Presentación del Producto   <br>**OBJ-01** -- ●         Cumplimiento de Regulaciones y Estándares   <br>**OBJ-01** -- ●         Optimización de la Estrategia de Precios   <br>**OBJ-01** -- ●         Gestión de Variantes de Producto    <br>**OBJ-01** -- ●         Control de Inventario
+Requisitos   asociados | **RI-03** -- ●         Autenticación y Autorización   <br>**RI-03** -- ●         Selección de Producto y Campos   Editables   <br>**RI-03** -- ●         Validación de Datos de Producto   <br>**RI-03** -- ●         Protección de Datos Sensibles
 Descripción | Se refiere a la   función que permite a los usuarios autorizados actualizar y editar la   información relacionada con un producto específico en el catálogo de   productos
 Precondición | Los usuarios   que intentan modificar datos de productos deben estar autenticados en el   sistema, lo que significa que han iniciado sesión con credenciales válidas
 Secuencia   normal | Paso | Acción
@@ -297,8 +297,8 @@ Comentarios | Ninguno
 
 RF-08 | CONSULTAR   PRODUCTOS
 -- | --
-Objetivos   asociados |  **OBJ-01**●         Visualización de Información de Producto   <br>**OBJ-01**●         Búsqueda Eficiente de Productos   <br>**OBJ-01**●         Comparación de Productos   <br>**OBJ-01**●         Acceso a Disponibilidad en Tiempo Real   <br>**OBJ-01**●         Facilitar la Experiencia del Cliente
-Requisitos   asociados |  **RI-03**●         Acceso a la Base de Datos de Productos   <br>**RI-03**●         Interfaz de Usuario Intuitiva   <br>**RI-03**●         Motor de Búsqueda Eficiente   <br>**RI-03**●         Información Actualizada   <br>**RI-03**●         Comparación de Productos
+Objetivos   asociados |  **OBJ-01** -- ●         Visualización de Información de Producto   <br>**OBJ-01** -- ●         Búsqueda Eficiente de Productos   <br>**OBJ-01** -- ●         Comparación de Productos   <br>**OBJ-01** -- ●         Acceso a Disponibilidad en Tiempo Real   <br>**OBJ-01** -- ●         Facilitar la Experiencia del Cliente
+Requisitos   asociados |  **RI-03** -- ●         Acceso a la Base de Datos de Productos   <br>**RI-03** -- ●         Interfaz de Usuario Intuitiva   <br>**RI-03** -- ●         Motor de Búsqueda Eficiente   <br>**RI-03** -- ●         Información Actualizada   <br>**RI-03** -- ●         Comparación de Productos
 Descripción | Se refiere a la   capacidad de los usuarios de una tienda en línea o sistema de gestión de   productos para buscar, ver y acceder a información detallada sobre los   productos disponibles en el catálogo.
 Precondición | Los usuarios   deben tener una conexión a Internet activa para acceder al sistema en línea y   consultar los productos.   El sistema de   gestión de productos, incluyendo la base de datos de productos y la interfaz   de usuario, debe estar en funcionamiento y disponible para su uso.
 Secuencia   normal | Paso | Acción
@@ -335,8 +335,8 @@ Comentarios | Ninguno
 
 RF-09 | ALTA DE   VENTA (REGISTRAR VENTA)
 -- | --
-Objetivos   asociados | **OBJ-03**●         Registro de Transacción   <br>**OBJ-03**●         Actualización de Inventario   <br>**OBJ-03**●         Cálculo de Precio Total   <br>**OBJ-03**●         Procesamiento de Pagos   <br>**OBJ-03**●         Generación de Recibos o Facturas   <br>**OBJ-03**●         Seguimiento de Ventas
-Requisitos   asociados | **RI-02**●         Interfaz de Usuario Intuitiva   <br>**RI-02**●         Captura de Detalles de Producto   <br>**RI-02**●         Cálculo de Precio Total   <br>**RI-02**●         Gestión de Inventario   <br>**RI-02**●         Procesamiento de Pagos   <br>**RI-02**●         Generación de Recibos o Facturas
+Objetivos   asociados | **OBJ-03** -- ●         Registro de Transacción   <br>**OBJ-03** -- ●         Actualización de Inventario   <br>**OBJ-03** -- ●         Cálculo de Precio Total   <br>**OBJ-03** -- ●         Procesamiento de Pagos   <br>**OBJ-03** -- ●         Generación de Recibos o Facturas   <br>**OBJ-03** -- ●         Seguimiento de Ventas
+Requisitos   asociados | **RI-02** -- ●         Interfaz de Usuario Intuitiva   <br>**RI-02** -- ●         Captura de Detalles de Producto   <br>**RI-02** -- ●         Cálculo de Precio Total   <br>**RI-02** -- ●         Gestión de Inventario   <br>**RI-02** -- ●         Procesamiento de Pagos   <br>**RI-02** -- ●         Generación de Recibos o Facturas
 Descripción | Se refiere al   proceso de documentar y registrar una transacción comercial en un sistema de   gestión de ventas y transacciones. Esta acción implica la captura de detalles   sobre los productos o servicios vendidos, el cálculo del precio total de la   venta, la actualización del inventario, el procesamiento de pagos y la   generación de documentos como recibos o facturas.
 Precondición | Si el usuario   está registrado en la tienda en línea, inicia sesión en su cuenta. Si no,   puede continuar como invitado.
 Secuencia   normal | Paso | Acción
@@ -371,8 +371,8 @@ Comentarios | Ninguno
 
 RF-10 | BAJA DE   VENTA (ELIMINAR VENTA)
 -- | --
-Objetivos   asociados | **OBJ-03**●         Corrección de Errores   <br>**OBJ-03**●         Gestión de Devoluciones   <br>**OBJ-03**●         Mantenimiento del Historial de Ventas   <br>**OBJ-03**●         Cumplimiento de Políticas de Devolución   <br>**OBJ-03**●         Protección de Datos de Pago
-Requisitos   asociados |  **RI-02**●         Identificación de la Venta a   Eliminar   <br>**RI-02**●         Autenticación y Autorización   <br>**RI-02**●         Verificación de Razonabilidad   <br>**RI-02**●         Registro de Auditoría   <br>**RI-02**●         Cumplimiento de Políticas Internas
+Objetivos   asociados | **OBJ-03** -- ●         Corrección de Errores   <br>**OBJ-03** -- ●         Gestión de Devoluciones   <br>**OBJ-03** -- ●         Mantenimiento del Historial de Ventas   <br>**OBJ-03** -- ●         Cumplimiento de Políticas de Devolución   <br>**OBJ-03** -- ●         Protección de Datos de Pago
+Requisitos   asociados |  **RI-02** -- ●         Identificación de la Venta a   Eliminar   <br>**RI-02** -- ●         Autenticación y Autorización   <br>**RI-02** -- ●         Verificación de Razonabilidad   <br>**RI-02** -- ●         Registro de Auditoría   <br>**RI-02** -- ●         Cumplimiento de Políticas Internas
 Descripción | Se refiere a la   capacidad de un sistema de gestión de ventas y transacciones para permitir a   los usuarios, generalmente personal autorizado, eliminar una transacción de   venta previamente registrada en el sistema
 Precondición | El sistema de   gestión de ventas y transacciones debe estar operativo y disponible para su   uso. El sistema debe estar en línea y accesible.
 Secuencia   normal | Paso | Acción
@@ -406,8 +406,8 @@ Comentarios | Ninguno
 
 RF-11 | MODIFICAR   DATOS DE LA VENTA
 -- | --
-Objetivos   asociados | **OBJ-03**●         Corrección de Errores   <br>**OBJ-03**●         Gestión de Devoluciones y Cambios   <br>**OBJ-03**●         Mantenimiento del Historial de Ventas   <br>**OBJ-03**●         Registro de Auditoría   <br>**OBJ-03**●         Actualización de Inventarios
-Requisitos   asociados | **RI-02**●         Identificación de la Venta a   Modificar   <br>**RI-02**●         Autenticación y Autorización   <br>**RI-02**●         Verificación de Razonabilidad   <br>**RI-02**●         Registro de Auditoría   <br>**RI-02**●         Cumplimiento de Políticas Internas
+Objetivos   asociados | **OBJ-03** -- ●         Corrección de Errores   <br>**OBJ-03** -- ●         Gestión de Devoluciones y Cambios   <br>**OBJ-03** -- ●         Mantenimiento del Historial de Ventas   <br>**OBJ-03** -- ●         Registro de Auditoría   <br>**OBJ-03** -- ●         Actualización de Inventarios
+Requisitos   asociados | **RI-02** -- ●         Identificación de la Venta a   Modificar   <br>**RI-02** -- ●         Autenticación y Autorización   <br>**RI-02** -- ●         Verificación de Razonabilidad   <br>**RI-02** -- ●         Registro de Auditoría   <br>**RI-02** -- ●         Cumplimiento de Políticas Internas
 Descripción | Se refiere a la   capacidad de un sistema de gestión de ventas y transacciones para permitir a   los usuarios realizar cambios en los detalles de una venta previamente   registrada en el sistema
 Precondición | Permite a los   usuarios corregir errores cometidos al ingresar una venta, como selecciones   incorrectas de productos, precios erróneos o cantidades inexactas.
 Secuencia   normal | Paso | Acción
@@ -447,8 +447,8 @@ Comentarios | Ninguno
 
 RF-12 | CONSULTAR   VENTAS
 -- | --
-Objetivos   asociados | **OBJ-03**●         Acceso a Datos de Ventas   <br>**OBJ-03**●         Búsqueda y Filtro Efectivos   <br>**OBJ-03**●         Visualización de Detalles   <br>**OBJ-03**●         Resumen de Ventas   <br>**OBJ-03**●         Seguimiento de Estado de Ventas   <br>**OBJ-03**●         Generación de Informes
-Requisitos   asociados | **RI-02**●         Interfaz de Usuario Intuitiva   <br>**RI-02**●         Búsqueda y Filtro Avanzados   <br>**RI-02**●         Visualización de Detalles de   Ventas   <br>**RI-02**●         Generación de Informes   <br>**RI-02**●         Velocidad y Rendimiento
+Objetivos   asociados | **OBJ-03** -- ●         Acceso a Datos de Ventas   <br>**OBJ-03** -- ●         Búsqueda y Filtro Efectivos   <br>**OBJ-03** -- ●         Visualización de Detalles   <br>**OBJ-03** -- ●         Resumen de Ventas   <br>**OBJ-03** -- ●         Seguimiento de Estado de Ventas   <br>**OBJ-03** -- ●         Generación de Informes
+Requisitos   asociados | **RI-02** -- ●         Interfaz de Usuario Intuitiva   <br>**RI-02** -- ●         Búsqueda y Filtro Avanzados   <br>**RI-02** -- ●         Visualización de Detalles de   Ventas   <br>**RI-02** -- ●         Generación de Informes   <br>**RI-02** -- ●         Velocidad y Rendimiento
 Descripción | Se refiere a la   capacidad de un sistema de gestión de ventas y transacciones de permitir a   los usuarios acceder y obtener información detallada sobre las ventas   registradas en el sistema
 Precondición | El usuario que   intenta consultar las ventas debe haber iniciado sesión en su cuenta en el   sistema y estar debidamente autenticado. Esto garantiza que solo el personal   autorizado tenga acceso a esta función.
 Secuencia   normal | Paso | Acción
