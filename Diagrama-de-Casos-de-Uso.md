@@ -8,7 +8,8 @@
 
 <br>
 
-![image](https://github.com/isaireyesp1/ejercicio1/assets/80172078/09c1424e-d666-4324-9f76-5fd9881c767b)
+![usuario](https://github.com/SistemasTecTlaxiaco/timshop3.0/assets/147105749/f2ace585-b02a-4532-81c9-af6266ff16f2)
+
 
 <br>
 <br>
@@ -18,14 +19,18 @@
 <br>
 
 
-![image](https://github.com/isaireyesp1/ejercicio1/assets/80172078/55b65c2f-9d9f-4bde-a528-6fbb98f176dd)
+![venta](https://github.com/SistemasTecTlaxiaco/timshop3.0/assets/147105749/c3fe9ae3-a5bd-4bcd-8a4d-c51e3cb1d52a)
+
 
 <br>
 <br>
 
 ## **Gestionar productos**
 
+<br>
 
-![image](https://github.com/isaireyesp1/ejercicio1/assets/80172078/55b65c2f-9d9f-4bde-a528-6fbb98f176dd)
+![producto](https://github.com/SistemasTecTlaxiaco/timshop3.0/assets/147105749/c1c9bc41-413e-45f0-b966-291d1c9c9411)
+
+
 
 </div>
