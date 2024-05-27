@@ -1,4 +1,4 @@
-<center>
+<div align="center">
 
 Inicio de la Aplicación 
 
@@ -23,4 +23,4 @@ Logeo con la wallet
 ![image](https://github.com/SistemasTecTlaxiaco/timshop3.0/assets/161645019/08b51112-c14c-4ede-90f8-b81418fa5ee7)
 ![image](https://github.com/SistemasTecTlaxiaco/timshop3.0/assets/161645019/8df81f40-4996-4b16-9fb9-dbb8baeb12d0)
 
-</center>
+</div>
