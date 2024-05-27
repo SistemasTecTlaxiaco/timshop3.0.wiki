@@ -1,7 +1,13 @@
 ![image](https://github.com/SistemasTecTlaxiaco/timshop3.0/assets/161645019/46d93bf9-ab72-47e0-96ab-b705e63e4d32)
+Inicio de la Aplicación 
+
 ![image](https://github.com/SistemasTecTlaxiaco/timshop3.0/assets/161645019/50a92ec0-dc37-4291-9bb4-c588a54f50e1)
 
+
+
 ![image](https://github.com/SistemasTecTlaxiaco/timshop3.0/assets/161645019/12d0181b-e465-47eb-b478-44b78e90fbf5)
+
+
 
 ![image](https://github.com/SistemasTecTlaxiaco/timshop3.0/assets/161645019/af9b9d94-d1e1-4cc2-8149-b2a49c95fd52)
 ![image](https://github.com/SistemasTecTlaxiaco/timshop3.0/assets/161645019/1a1ca7fb-d0b8-4fac-815b-36f9ad34dbd3)
