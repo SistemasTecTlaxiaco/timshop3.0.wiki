@@ -7,7 +7,7 @@ ___
 ## [Productos DRS Inicio ](https://github.com/SistemasTecTlaxiaco/timshop3.0/wiki/Productos-DRS)
 ## [Portada ](https://github.com/SistemasTecTlaxiaco/timshop3.0/wiki/Portada)
 ## [Índice](https://github.com/SistemasTecTlaxiaco/timshop3.0/wiki/Indice)
-
+## [Lista de Figuras ](https://github.com/SistemasTecTlaxiaco/timshop3.0/wiki/Lista-de-Figuras)
 
 ## [Descripción del Sistema Actual ](https://github.com/SistemasTecTlaxiaco/timshop3.0/wiki/Descripci%C3%B3n-del-Sistema)
 ## [Objetivo del Sistema ](https://github.com/SistemasTecTlaxiaco/timshop3.0/wiki/Objetivos-del-sistema)
