@@ -1,5 +1,5 @@
 <center>
-/N
+
 Inicio de la Aplicación 
 
 ![image](https://github.com/SistemasTecTlaxiaco/timshop3.0/assets/161645019/46d93bf9-ab72-47e0-96ab-b705e63e4d32)
