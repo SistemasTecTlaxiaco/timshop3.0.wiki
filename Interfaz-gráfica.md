@@ -1,6 +1,8 @@
-![image](https://github.com/SistemasTecTlaxiaco/timshop3.0/assets/161645019/46d93bf9-ab72-47e0-96ab-b705e63e4d32)
+<center>
 Inicio de la Aplicación 
+![image](https://github.com/SistemasTecTlaxiaco/timshop3.0/assets/161645019/46d93bf9-ab72-47e0-96ab-b705e63e4d32)
 
+Logeo con la wallet
 ![image](https://github.com/SistemasTecTlaxiaco/timshop3.0/assets/161645019/50a92ec0-dc37-4291-9bb4-c588a54f50e1)
 
 
@@ -16,3 +18,5 @@ Inicio de la Aplicación
 ![image](https://github.com/SistemasTecTlaxiaco/timshop3.0/assets/161645019/2a3ca042-28fc-428c-8da3-7bf0a1f71494)
 ![image](https://github.com/SistemasTecTlaxiaco/timshop3.0/assets/161645019/08b51112-c14c-4ede-90f8-b81418fa5ee7)
 ![image](https://github.com/SistemasTecTlaxiaco/timshop3.0/assets/161645019/8df81f40-4996-4b16-9fb9-dbb8baeb12d0)
+
+</center>
