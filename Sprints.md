@@ -1,12 +1,12 @@
-# Sprint 1
+# <h1>Sprint 1</h1>
 
-### <h1>Descarga del contrato</h1>
+### <h2>Descarga del contrato</h2>
 
 El contrato se Descarga en el siguiente link: https://github.com/near-examples/guest-book-examples
 
 Este repositorio se descargará con la ayuda de git bash here  se abre la carpeta en donde se quiera descargar y listo
 
-### correr contrato
+### <h2>correr contrato</h2>
 El siguiente contrato después de instalar los requerimientos que vienen en la parte del link:
 
 ### installs fnm (Fast Node Manager)
@@ -37,7 +37,7 @@ near --help
 
 
 
-### probar metodos
+### <h2>probar metodos</h2>
 
 # Sprint 2
 
