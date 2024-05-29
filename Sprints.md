@@ -41,10 +41,12 @@ near --help
 
 Método de Agregar Mensaje
 
+![image](https://github.com/SistemasTecTlaxiaco/timshop3.0/assets/124282290/1a763980-3db1-47c2-81af-b099985a4c10)
 
 
 Método de Solicitar Mensaje
 
+![image](https://github.com/SistemasTecTlaxiaco/timshop3.0/assets/124282290/f705fe71-e018-484c-947e-464f7a7d6677)
 
 
 # Sprint 2
