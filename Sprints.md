@@ -1,6 +1,6 @@
 # Sprint 1
 
-### Descarga del contrato
+### <h1>Descarga del contrato</h1>
 
 El contrato se Descarga en el siguiente link: https://github.com/near-examples/guest-book-examples
 
