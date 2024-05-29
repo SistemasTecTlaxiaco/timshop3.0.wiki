@@ -1077,11 +1077,702 @@ export { add_message, add_p, add_product, add_purchase, get_messages, remove_pro
 
 # sprint 3
 
-### desarrollo del frontend
+### <h2>CREACION DEL FRONTEND</h2>
 
-### creacion de pruebas
+En este apartado se presenta el código que se utilizó en el desarrollo del frontend el cual es el siguiente
 
-### pruebas unitarias
+Archivo index.html
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tienda de Artesanías</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Estilos del encabezado */
+header {
+    background-color: #f8f8f8;
+    padding: 20px 0;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 24px;
+    color: #333;
+    display: inline-block;
+}
+
+nav ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+nav ul li {
+    display: inline;
+    margin-right: 20px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #666;
+}
+
+/* Estilos de la sección destacada */
+#featured {
+    padding: 40px 0;
+}
+
+#featured h2 {
+    font-size: 28px;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+/* Estilos de la sección de categorías */
+#categories {
+    padding: 40px 0;
+}
+
+#categories h2 {
+    font-size: 28px;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+/* Estilos del footer */
+footer {
+    background-color: #333;
+    color: #fff;
+    padding: 20px 0;
+    text-align: center;
+}
+
+footer p {
+    margin: 0;
+}
+
+/* Estilos del formulario de suscripción */
+footer form {
+    margin-top: 10px;
+}
+
+footer input[type="email"] {
+    padding: 10px;
+    width: 200px;
+}
+
+footer input[type="submit"] {
+    padding: 10px 20px;
+    background-color: #666;
+    border: none;
+    color: #fff;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+footer input[type="submit"]:hover {
+    background-color: #555;
+}
+
+    </style>
+</head>
+<body>
+    <!-- Encabezado -->
+    <header>
+        <div class="container">
+            <h1>Tienda de Artesanías</h1>
+            <nav>
+                <ul>
+                    <li><a href="#">Inicio</a></li>
+                    <li><a href="productos.html">Productos</a></li>
+                    <li><a href="ventas.html">Ventas</a></li>
+                    <li><a href="#">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Sección Destacada -->
+    <section id="featured">
+        <div class="container">
+            <h2>Productos Destacados</h2>
+            <!-- Aquí irían los productos destacados -->
+        </div>
+    </section>
+
+    <!-- Sección de Categorías -->
+    <section id="categories">
+        <div class="container">
+            <h2>Categorías</h2>
+            <!-- Aquí irían las imágenes de las categorías -->
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>Suscríbete para recibir ofertas especiales</p>
+            <!-- Aquí iría el formulario de suscripción -->
+        </div>
+    </footer>
+</body>
+</html>
+
+
+
+Archivo productos.html
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Productos - Tienda de Artesanías</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+/* Estilos de la sección de productos */
+#products {
+    padding: 40px 0;
+}
+
+#products h2 {
+    font-size: 28px;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.product {
+    display: inline-block;
+    width: calc(33% - 20px);
+    margin-right: 20px;
+    margin-bottom: 40px;
+    vertical-align: top;
+}
+
+.product img {
+    width: 100%;
+    height: auto;
+    border-radius: 5px;
+}
+
+.product h3 {
+    font-size: 20px;
+    margin: 10px 0;
+    color: #333;
+}
+
+.product p {
+    color: #666;
+}
+
+.product .price {
+    font-weight: bold;
+    color: #333;
+}
+
+.product button {
+    padding: 10px 20px;
+    background-color: #666;
+    border: none;
+    color: #fff;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.product button:hover {
+    background-color: #555;
+}
+/* Estilos generales */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Estilos del encabezado */
+header {
+    background-color: #f8f8f8;
+    padding: 20px 0;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 24px;
+    color: #333;
+    display: inline-block;
+}
+
+nav ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+nav ul li {
+    display: inline;
+    margin-right: 20px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #666;
+}
+
+/* Estilos de la sección destacada */
+#featured {
+    padding: 40px 0;
+}
+
+#featured h2 {
+    font-size: 28px;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+/* Estilos de la sección de categorías */
+#categories {
+    padding: 40px 0;
+}
+
+#categories h2 {
+    font-size: 28px;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+/* Estilos del footer */
+footer {
+    background-color: #333;
+    color: #fff;
+    padding: 20px 0;
+    text-align: center;
+}
+
+footer p {
+    margin: 0;
+}
+
+/* Estilos del formulario de suscripción */
+footer form {
+    margin-top: 10px;
+}
+
+footer input[type="email"] {
+    padding: 10px;
+    width: 200px;
+}
+
+footer input[type="submit"] {
+    padding: 10px 20px;
+    background-color: #666;
+    border: none;
+    color: #fff;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+footer input[type="submit"]:hover {
+    background-color: #555;
+}
+
+
+    </style>
+</head>
+<body>
+    <!-- Encabezado -->
+    <header>
+        <div class="container">
+            <h1>Tienda de Artesanías</h1>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="#">Productos</a></li>
+                    <li><a href="ventas.html">Ventas</a></li>
+                    <li><a href="#">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Sección de Productos -->
+    <section id="products">
+        <div class="container">
+            <h2>Productos</h2>
+            <div class="product">
+                <img src="Arte.png" alt="Producto 1">
+                <h3>Alebrije</h3>
+                <p>Alebrije de Pantera </p>
+                <span class="price">$200.00 NEARS</span>
+                <BR>
+                <button>Agregar al carrito</button>
+            </div>
+           <div class="product">
+                <img src="Ar.png" alt="Producto 1">
+                <h3>Canastas de Palma</h3>
+                <p>Productos de Palma(Canastos) </p>
+                <span class="price">$200.00 NEARS</span>
+                <BR>
+                <button>Agregar al carrito</button>
+            </div>
+            <div class="product">
+                <img src="Artes.png" alt="Producto 1">
+                <h3>Textiles Bordaos</h3>
+                <p>Productos bordados a mano con una tela especial </p>
+                <span class="price">$200.00 NEARS</span>
+                <BR>
+                <button>Agregar al carrito</button>
+            </div>
+            <!-- Repite este bloque para más productos -->
+        </div>
+    </section>
+
+    <section id="products">
+        <div class="container">
+            <div class="product">
+                <img src="Art.png" alt="Producto 1">
+                <h3>Artesanias de Barro</h3>
+                <p>Productos de Ceramica, elaboradas a base de barro y pintadas artesanalmente </p>
+                <span class="price">$200.00 NEARS</span>
+                <BR>
+                <button>Agregar al carrito</button>
+            </div>
+            <!-- Repite este bloque para más productos -->
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>Suscríbete para recibir ofertas especiales</p>
+            <!-- Aquí iría el formulario de suscripción -->
+        </div>
+    </footer>
+</body>
+</html>
+
+
+Archivo ventas.html
+
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ventas - Tienda de Artesanías</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+/* Estilos generales */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Estilos del encabezado */
+header {
+    background-color: #f8f8f8;
+    padding: 20px 0;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 24px;
+    color: #333;
+    display: inline-block;
+}
+
+nav ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+nav ul li {
+    display: inline;
+    margin-right: 20px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #666;
+}
+
+/* Estilos de la sección destacada */
+#featured {
+    padding: 40px 0;
+}
+
+#featured h2 {
+    font-size: 28px;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+/* Estilos de la sección de categorías */
+#categories {
+    padding: 40px 0;
+}
+
+#categories h2 {
+    font-size: 28px;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+/* Estilos del footer */
+footer {
+    background-color: #333;
+    color: #fff;
+    padding: 20px 0;
+    text-align: center;
+}
+
+footer p {
+    margin: 0;
+}
+
+/* Estilos del formulario de suscripción */
+footer form {
+    margin-top: 10px;
+}
+
+footer input[type="email"] {
+    padding: 10px;
+    width: 200px;
+}
+
+footer input[type="submit"] {
+    padding: 10px 20px;
+    background-color: #666;
+    border: none;
+    color: #fff;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+footer input[type="submit"]:hover {
+    background-color: #555;
+}
+
+/* Estilos de la sección de ventas */
+#sales {
+    padding: 40px 0;
+}
+
+#sales h2 {
+    font-size: 28px;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.sale {
+    background-color: #f9f9f9;
+    border-radius: 5px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.sale h3 {
+    font-size: 20px;
+    margin: 0;
+    color: #333;
+}
+
+.sale p {
+    margin: 5px 0;
+    color: #666;
+}
+
+.sale ul {
+    list-style: none;
+    padding: 0;
+    margin: 10px 0;
+}
+
+.sale ul li {
+    margin-bottom: 5px;
+}
+
+.sale ul li:last-child {
+    margin-bottom: 0;
+}
+
+/* Estilos del footer */
+footer {
+    background-color: #333;
+    color: #fff;
+    padding: 20px 0;
+    text-align: center;
+}
+
+footer p {
+    margin: 0;
+}
+
+/* Estilos del formulario de suscripción */
+footer form {
+    margin-top: 10px;
+}
+
+footer input[type="email"] {
+    padding: 10px;
+    width: 200px;
+}
+
+footer input[type="submit"] {
+    padding: 10px 20px;
+    background-color: #666;
+    border: none;
+    color: #fff;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+footer input[type="submit"]:hover {
+    background-color: #555;
+}
+
+
+    </style>
+</head>
+<body>
+    <!-- Encabezado -->
+    <header>
+        <div class="container">
+            <h1>Tienda de Artesanías</h1>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="productos.html">Productos</a></li>
+                    <li><a href="#">Ventas</a></li>
+                    <li><a href="#">Contacto</a></li>
+                    
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Sección de Ventas -->
+    <section id="sales">
+        <div class="container">
+            <h2>Ventas</h2>
+            <div class="sale">
+                <h3>Número de Pedido: #123456</h3>
+                <p>Fecha de Compra: 28/05/2024</p>
+                <ul>
+                    <li>Alebrije de Pantera - $200.00 NEARS</li>
+                    <li>Canastas de Palma - $25.00 NEARS</li>
+                    <!-- Agrega más productos si es necesario -->
+                </ul>
+                <p>Total de la Compra: $225.00 NEARS</p>
+            </div>
+            <!-- Repite este bloque para más ventas -->
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>Suscríbete para recibir ofertas especiales</p>
+            <!-- Aquí iría el formulario de suscripción -->
+        </div>
+    </footer>
+</body>
+</html>
+
+
+
+### <h2>CREACION DE PRUEBAS UNITARIAS</h2>
+
+Pruebas en typescript 
+
+// product.ts
+export class Product {
+    constructor(public id: string, public name: string, public price: number) {}
+
+    // Método para calcular el precio total de cierta cantidad de productos
+    calculateTotalPrice(quantity: number): number {
+        return this.price * quantity;
+    }
+}
+
+// sale.ts
+import { Product } from './product';
+
+export class Sale {
+    constructor(public product: Product, public quantity: number) {}
+
+    // Método para calcular el subtotal de una venta
+    calculateSubtotal(): number {
+        return this.product.price * this.quantity;
+    }
+}
+
+
+Pruebas utilizando jest
+
+// product.test.ts
+import { Product } from './product';
+
+describe('Product', () => {
+    it('should calculate total price correctly', () => {
+        const product = new Product('p001', 'Product A', 10);
+        const totalPrice = product.calculateTotalPrice(3);
+        expect(totalPrice).toBe(30); // 10 * 3 = 30
+    });
+});
+
+// sale.test.ts
+import { Product } from './product';
+import { Sale } from './sale';
+
+describe('Sale', () => {
+    it('should calculate subtotal correctly', () => {
+        const product = new Product('p001', 'Product A', 10);
+        const sale = new Sale(product, 3);
+        const subtotal = sale.calculateSubtotal();
+        expect(subtotal).toBe(30); // 10 * 3 = 30
+    });
+});
+
+
+
+
+### <h2>EJECUTAR PRUEVAS</h2>
+
+Ejecución de las pruebas mencionadas anteriormente 
+
+![image](https://github.com/SistemasTecTlaxiaco/timshop3.0/assets/124282290/78e232c0-64ae-4ddb-939f-18d57b58553d)
+
+
 
 
 
