@@ -21,6 +21,8 @@ ___
 ## [Requisitos No Funcionales ](https://github.com/SistemasTecTlaxiaco/timshop3.0/wiki/Requisitos-no-funcionales)
 
 ## [Diagrama de Clases ](https://github.com/SistemasTecTlaxiaco/timshop3.0/wiki/Diagrama-de-Clases)
+## [Diagrama de Clases ](https://github.com/SistemasTecTlaxiaco/timshop3.0/wiki/Diagrama-de-Clases)
+## [Diagrama de Clases ](https://github.com/SistemasTecTlaxiaco/timshop3.0/wiki/Diagrama-de-Clases)
 
 ## [Metodología de Desarrollo](https://github.com/SistemasTecTlaxiaco/timshop3.0/wiki/Metodolog%C3%ADa-de-Desarrollo)
 ## [Conclusión](https://github.com/SistemasTecTlaxiaco/timshop3.0/wiki/Conclusion)
