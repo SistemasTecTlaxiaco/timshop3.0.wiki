@@ -1,24 +1,57 @@
 # Sprint 1
 
-desarrollo del backend
+### Descarga del contrato
 
-correr contrato
+El contrato se Descarga en el siguiente link: https://github.com/near-examples/guest-book-examples
 
-probar metodos
+Este repositorio se descargará con la ayuda de git bash here  se abre la carpeta en donde se quiera descargar y listo
+
+### correr contrato
+El siguiente contrato después de instalar los requerimientos que vienen en la parte del link:
+
+### installs fnm (Fast Node Manager)
+winget install Schniz.fnm
+### download and install Node.js
+fnm use --install-if-missing 20
+### verifies the right Node.js version is in the environment
+node -v # should print `v20.14.0`
+### verifies the right NPM version is in the environment
+npm -v # should print `10.7.0`
+
+
+### Install nvm (https://github.com/nvm-sh/nvm?tab=readme-ov-file#installing-and-updating)
+curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.7/install.sh | bash
+source ~/.bashrc
+
+### Install node
+nvm install node
+
+### Install near-cli
+npm install -g near-cli
+
+### near-cli works!
+near --help
+
+
+![image](https://github.com/SistemasTecTlaxiaco/timshop3.0/assets/124282290/ae1cc2ef-7693-4afb-9f32-7fb56a26abce)
+
+
+
+### probar metodos
 
 # Sprint 2
 
-desarrollo de metodos dentro del backend
+### desarrollo de metodos dentro del backend
 
-correr contrato 
+### correr contrato 
 
 # sprint 3
 
-desarrollo del frontend
+### desarrollo del frontend
 
-creacion de pruebas
+### creacion de pruebas
 
-pruebas unitarias
+### pruebas unitarias
 
 
 
